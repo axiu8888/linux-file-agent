@@ -1,0 +1,24 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec.bak
+
+# PyCharm
+.idea/
+*.iml
+
+# 配置文件含明文密码，不纳入版本管理（仓库里保留 config.example.ini 模板）
+config.ini
+
+# 打包产物
+*.exe
+!pscp.exe
+!putty.exe

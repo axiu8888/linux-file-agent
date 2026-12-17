@@ -1,0 +1,29 @@
+# Linux 文件助手 - 项目配置
+# PyCharm / VSCode / pip 都能自动识别这个文件
+
+[project]
+name = "linux-file-assistant"
+version = "1.0.0"
+description = "通过 SFTP 查看/新建/删除 Linux 服务器文件与目录、支持拖拽批量上传的 Windows 桌面小工具"
+requires-python = ">=3.8"
+dependencies = [
+    "paramiko>=3.4",
+    "tkinterdnd2>=0.4",
+]
+
+# 可选依赖：自己打包 exe 时才需要
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+# PyInstaller 构建配置（可选，命令行打包会用到；用 build.spec 时以 spec 为准）
+[tool.pyinstaller]
+name = "Linux文件助手"
+entry = "sftp_manager.py"
+onefile = true
+windowed = true
+icon = "icon.ico"
+
+[tool.setuptools]
+py-modules = ["sftp_manager", "remote_fs"]

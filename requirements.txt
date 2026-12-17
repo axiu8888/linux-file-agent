@@ -1,0 +1,11 @@
+# Linux 文件助手 - 运行依赖
+# 安装：pip install -r requirements.txt
+
+# SFTP / SSH 连接核心库
+paramiko>=3.4
+
+# 拖拽上传（Windows 文件/文件夹拖入窗口）
+tkinterdnd2>=0.4
+
+# 下面这个只在"自己打包 exe"时需要，运行程序不需要，可按需取消注释
+# pyinstaller>=6.0
